@@ -1,0 +1,80 @@
+.description-box {
+    background: linear-gradient(135deg, #1a1a1a 0%, #222222 100%);
+    padding: 80px 20px;
+    margin: 120px auto 0;
+    max-width: 900px;
+    border-radius: 20px;
+    border: 2px solid #333333;
+    box-shadow: 0 50px 40px rgba(0,0,0,0.5);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background-color: #0f0f0f;
+}
+
+.description-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #00ffff, #00e6e6, #00ffff);
+}
+
+.desc-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.page-title {
+    font-size: 42px;
+    color: #ffffff;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.desc-text {
+    font-size: 20px;
+    color: #cccccc;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    padding: 0 20px;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #00ffff;
+    color: #000000;
+    padding: 18px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,255,255,0.3);
+}
+
+.cta-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,255,255,0.4);
+    background: #00e6e6;
+}
+
+.navbar { position: fixed; top: 0; width: 100%; background: #111; padding: 15px 0; z-index: 1000; }
+.nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+.logo h2 { color: #00ffff; font-size: 24px; }
+.nav-menu { display: flex; list-style: none; }
+.nav-menu li { margin-left: 25px; }
+.nav-menu a { color: #fff; text-decoration: none; font-weight: bold; transition: color 0.3s; }
+.nav-menu a:hover { color: #00ffff; }
+
+.footer { background: #0f0f0f; padding: 30px; text-align: center; border-top: 1px solid #333; margin-top: 80px; }
+.footer p { color: #999; }
+
+@media (max-width: 768px) {
+    .nav-menu { display: none; }
+    .page-title { font-size: 32px; }
+    .desc-text { font-size: 18px; }
+    .description-box { margin: 100px 10px 0; padding: 60px 15px; }
+}
